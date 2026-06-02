@@ -1,0 +1,10 @@
+<Test>
+  <Key moduleID="104463" loginName="" />
+  <Slot>
+    <!-- Cluster: 10-11 of one symbol - awards mid tier (10-11 pays e.g. $50). -->
+    <Spin stage="BaseGame" comment="Cluster tier 10-11: 11 of High1">
+      <Display name="ReelSet1" />
+      <ReelSet1 seed="0,5|0,5|0,5|0,5|0,5|0,5" />
+    </Spin>
+  </Slot>
+</Test>

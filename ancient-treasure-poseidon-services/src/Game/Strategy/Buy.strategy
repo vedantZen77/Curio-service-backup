@@ -1,0 +1,7 @@
+<Strategy>
+	<Stage state="BaseGame">
+		<Event type="Purchase" bet="Default" option="0" weight="1" />
+		<Event type="Purchase" bet="Default" option="1" weight="0" />
+		<Event type="Purchase" bet="Default" option="2" weight="0" />
+	</Stage>
+</Strategy>

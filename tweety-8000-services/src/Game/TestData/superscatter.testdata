@@ -1,0 +1,14 @@
+<Test>
+  <Key moduleID="104463" loginName="" />
+  <Slot>
+    <Spin stage="BaseGame">
+      <Display name="ReelSet1" />
+      <ReelSet1 seed="35,5|32,3|125,2|30,6|34,6|137,6" />
+      <Density type="0" />
+    </Spin>
+
+    <Bonus stage="FreeSpinsChoice" name="FreeSpinsChoice">
+      <FreeSpinsChoice pickIndex="4" />
+    </Bonus>
+  </Slot>
+</Test>

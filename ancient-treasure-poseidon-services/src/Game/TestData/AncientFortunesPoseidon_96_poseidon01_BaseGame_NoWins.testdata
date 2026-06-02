@@ -1,0 +1,29 @@
+<Test>
+  <Key moduleID="103839" clientID="50300" loginName="atpt1" />
+  <Slot>
+    <Spin stage="BaseGame" comment="0xScatters - 0xWilds">
+      <Display name="ReelSet1" />
+      <ReelSet1 seed="28,3|13,4|125,2|127,5|61,4|32,5|1,3,1,10" />
+      <Density type="2" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="BaseGame" comment="0xScatters - 1xWilds">
+      <Display name="ReelSet1" />
+      <ReelSet1 seed="51,2|87,4|82,3|91,4|101,2|80,7|5,9,9,0" />
+      <Density type="0" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="BaseGame" comment="0xScatters - 2xWilds">
+      <Display name="ReelSet4" />
+      <ReelSet4 seed="28,2|96,4|7,3|86,4|16,6|7,4|1,0,3,0" />
+      <Density type="1" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="BaseGame" comment="0xScatters - 3xWilds">
+      <Display name="ReelSet4" />
+      <ReelSet4 seed="71,5|45,6|58,3|71,2|75,3|16,2|0,0,0,8" />
+      <Density type="0" />
+      <Jackpot trigger="0" />
+    </Spin>
+  </Slot>
+</Test>

@@ -1,0 +1,11 @@
+﻿<Test>
+  <Key moduleID="104998" loginName="FLPT13" />
+  <Slot>
+    <Spin stage="BaseGame">
+      <Display name="ReelSet4" />
+      <ReelSet4 seed="60,8|40,8|43,8|90,8|17,8|122,8" >
+      </ReelSet4>
+      <Density type="0" />
+    </Spin>
+  </Slot>
+</Test>

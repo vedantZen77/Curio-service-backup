@@ -1,0 +1,6 @@
+<Strategy>
+  <Stage state="JackpotPick">
+    <!-- Drives direct bonus requests while in JackpotPick bonus stage -->
+    <Event type="Bonus" weight="1" />
+  </Stage>
+</Strategy>

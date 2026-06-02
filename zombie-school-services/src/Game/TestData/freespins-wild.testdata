@@ -1,0 +1,24 @@
+﻿<Test>
+  <Key moduleID="104463" loginName="" />
+  <Slot>
+    <Spin stage="BaseGame">
+      <Display name="ReelSet1" />
+      <ReelSet1 seed="35,3|31,4|125,2|47,6|34,6|134,6" />
+      <Density type="0" />
+    </Spin>
+
+    <Bonus stage="FreeSpinsChoice" name="FreeSpinsChoice">
+      <FreeSpinsChoice pickIndex="5" />
+    </Bonus>
+
+ <Spin stage="FreeSpins" >
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="22,7|25,5|72,4|115,2|74,3|84,6">
+        <Collapse seed="0,1|24,2|72,4|127,0|118,0|106,0" />
+        <Collapse seed="97,1|116,1|33,4|127,0|118,0|106,0" />
+      </ReelSet5>
+      <Density type="1" />
+      <Jackpot trigger="0" />
+    </Spin>
+  </Slot>
+</Test>

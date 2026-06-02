@@ -1,0 +1,10 @@
+<Test>
+  <Key moduleID="104463" loginName="" />
+  <Slot>
+    <!-- Cluster + Scatter: Both scatter win (e.g. 4+ Scatter) and cluster win(s). -->
+    <Spin stage="BaseGame" comment="Scatter and cluster: 4+ Scatter and 8+ High1">
+      <Display name="ReelSet1" />
+      <ReelSet1 seed="30,5|23,5|99,5|20,5|99,5|130,5" />
+    </Spin>
+  </Slot>
+</Test>

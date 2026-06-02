@@ -1,0 +1,8 @@
+{
+  "EntryPoint": "Anvil.Slot.Forge-2.3.3.dll",
+  "GameFiles": {
+    "Logic": "104463.dll",
+    "Config": "104463.json",
+    "Platform": "104463.forge.json"
+  }
+}

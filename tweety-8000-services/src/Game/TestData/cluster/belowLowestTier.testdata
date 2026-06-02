@@ -1,0 +1,10 @@
+<Test>
+  <Key moduleID="104463" loginName="" />
+  <Slot>
+    <!-- Cluster: 7 of a symbol - below lowest tier (8), no cluster win. -->
+    <Spin stage="BaseGame" comment="Cluster below lowest tier: 7 of High1 = no win">
+      <Display name="ReelSet1" />
+      <ReelSet1 seed="1,5|2,5|3,5|4,5|5,5|6,5" />
+    </Spin>
+  </Slot>
+</Test>

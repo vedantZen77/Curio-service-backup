@@ -1,0 +1,73 @@
+<Test>
+  <Key moduleID="104463" loginName="" />
+  <Slot>
+   <!-- 4-scatter retrigger with win path to validate bomb finalization timing -->
+   <Spin stage="BaseGame" comment="4xScatter">
+      <Display name="ReelSet8" />
+      <ReelSet8 seed="29,5|80,5|96,5|130,5|30,5|20,5" />
+    </Spin>
+
+    <Spin stage="FreeSpins" comment="4xScatter">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="72,5|66,5|98,5|32,5|67,5|64,5" />
+    </Spin>
+    
+    <Spin stage="FreeSpins" comment="Free spin">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="31,5|13,5|27,5|127,5|116,5|10,5" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="Free spin">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="31,5|13,5|27,5|127,5|116,5|10,5" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="Free spin">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="31,5|13,5|27,5|127,5|116,5|10,5" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="Free spin">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="31,5|13,5|27,5|127,5|116,5|10,5" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="Free spin">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="31,5|13,5|27,5|127,5|116,5|10,5" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="Free spin">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="31,5|13,5|27,5|127,5|116,5|10,5" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="Free spin">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="31,5|13,5|27,5|127,5|116,5|10,5" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="Free spin">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="31,5|13,5|27,5|127,5|116,5|10,5" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="Free spin">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="31,5|13,5|27,5|127,5|116,5|10,5" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="Free spin">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="31,5|13,5|27,5|127,5|116,5|10,5" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="Free spin">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="31,5|13,5|27,5|127,5|116,5|10,5" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="Free spin">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="31,5|13,5|27,5|127,5|116,5|10,5" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="Free spin">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="31,5|13,5|27,5|127,5|116,5|10,5" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="Free spin">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="31,5|13,5|27,5|127,5|116,5|10,5" />
+    </Spin>
+
+  </Slot>
+</Test>

@@ -1,0 +1,14 @@
+<Test>
+  <Key moduleID="103839" clientID="50300" loginName="atpt12" />
+  <Slot>
+    <Spin stage="BaseGame" comment="0xScatters - 1xWilds">
+      <Display name="ReelSet2" />
+      <ReelSet2 seed="167,2|68,3|171,2|149,6|147,4|94,5|10,4,2,0" />
+      <Density type="0" />
+      <Jackpot trigger="1" />
+    </Spin>
+    <Bonus name="JackpotPick" comment="Force the Mega jackpot to be won, in 3 picks">
+      <Jackpot jackpotType="Mega" picks="Mega,Mega,Mega" />
+    </Bonus>
+  </Slot>
+</Test>

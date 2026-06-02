@@ -1,0 +1,23 @@
+<Test>
+  <Key moduleID="103839" clientID="50300" loginName="atpt14" />
+  <Slot>
+    <Spin stage="BaseGame" comment="0xScatters - 1xWilds">
+      <Display name="ReelSet2" />
+      <ReelSet2 seed="167,2|68,3|171,2|149,6|147,4|94,5|10,4,2,0" />
+      <Density type="0" />
+      <Jackpot trigger="1" />
+    </Spin>
+    <Bonus name="JackpotPick" comment="Win Mini Jackpot">
+      <Jackpot jackpotType="Mini" />
+    </Bonus>
+    <Bonus name="JackpotPick" comment="Win Minor Jackpot">
+      <Jackpot jackpotType="Minor" />
+    </Bonus>
+    <Bonus name="JackpotPick" comment="Win Major Jackpot">
+      <Jackpot jackpotType="Major" />
+    </Bonus>
+    <Bonus name="JackpotPick" comment="Win Mega Jackpot">
+      <Jackpot jackpotType="Mega" />
+    </Bonus>
+  </Slot>
+</Test>

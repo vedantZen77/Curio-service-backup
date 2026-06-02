@@ -1,0 +1,9 @@
+<Test>
+  <Key moduleID="104998" loginName="FLPT14" />
+  <Slot>
+    <Spin stage="BaseGame" comment="BaseGame:Spin:ReelSet4 Max Payout">
+		<Display name="ReelSet4" />
+		<ReelSet4 seed="82,5|29,6|55,5|127,6|106,6|60,7" />
+	</Spin>
+  </Slot>
+</Test>

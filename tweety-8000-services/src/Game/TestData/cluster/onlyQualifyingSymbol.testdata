@@ -1,0 +1,10 @@
+<Test>
+  <Key moduleID="104463" loginName="" />
+  <Slot>
+    <!-- Cluster: Only symbols at or above threshold win (e.g. 10 High1 wins, 5 High2 does not). -->
+    <Spin stage="BaseGame" comment="Cluster only qualifying: High1 10, High2 5">
+      <Display name="ReelSet1" />
+      <ReelSet1 seed="0,5|0,5|5,5|5,5|10,5|15,5" />
+    </Spin>
+  </Slot>
+</Test>

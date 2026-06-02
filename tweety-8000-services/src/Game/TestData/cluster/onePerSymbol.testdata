@@ -1,0 +1,10 @@
+<Test>
+  <Key moduleID="104463" loginName="" />
+  <Slot>
+    <!-- Cluster: One payout per symbol - 12+ of High1 awards only highest tier once. -->
+    <Spin stage="BaseGame" comment="Cluster one per symbol: 15 High1 = single 12+ tier win">
+      <Display name="ReelSet1" />
+      <ReelSet1 seed="0,5|0,5|0,5|0,5|0,5|0,5" />
+    </Spin>
+  </Slot>
+</Test>

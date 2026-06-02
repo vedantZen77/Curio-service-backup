@@ -1,0 +1,339 @@
+<Test>
+  <Key moduleID="103839" clientID="50300" loginName="atpt5" />
+  <Slot>
+    <Spin stage="BaseGame" comment="4xScatter">
+      <Display name="ReelSet1" />
+      <ReelSet1 seed="83,3|62,4|125,2|29,6|34,6|133,6|10,7,6,4" />
+      <Density type="0" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="6xHigh1">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="24,2|40,6|164,5|47,2|116,4|84,7|1,1,5,1">
+        <Collapse seed="123,1|40,0|41,1|47,0|116,0|31,1|4,2,10" />
+      </ReelSet5>
+      <Density type="2" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="5xHigh1">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="24,3|29,4|42,2|110,4|123,5|51,2|5,1,1,1">
+        <Collapse seed="53,1|29,0|42,0|110,0|17,1|51,0|3,10,11" />
+      </ReelSet5>
+      <Density type="2" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="4xHigh1">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="20,6|82,2|36,3|82,5|5,3|43,2|10,1,1,11">
+        <Collapse seed="39,1|150,1|36,0|82,0|5,0|43,0|2,8" />
+      </ReelSet5>
+      <Density type="1" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="3xHigh1">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="24,4|132,2|125,4|118,2|10,3|129,6|11,5,1,9">
+        <Collapse seed="61,1|17,1|125,0|118,0|10,0|129,0|2" />
+      </ReelSet5>
+      <Density type="1" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="2xHigh1">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="20,7|81,5|74,4|95,5|39,3|76,7|1,1,6,5">
+        <Collapse seed="57,1|40,1|74,0|95,0|39,0|76,0|" />
+      </ReelSet5>
+      <Density type="2" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="6xHigh2">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="54,6|14,5|66,5|87,4|118,6|136,4|6,3,3,8">
+        <Collapse seed="85,1|20,1|46,1|132,1|33,1|139,1|" />
+      </ReelSet5>
+      <Density type="1" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="5xHigh2">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="70,7|132,5|56,3|12,2|148,6|18,5|6,2,5,7">
+        <Collapse seed="121,1|117,1|83,1|12,0|39,1|18,0|5" />
+      </ReelSet5>
+      <Density type="0" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="4xHigh2">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="38,6|87,5|103,6|39,5|63,2|86,5|9,3,7,2">
+        <Collapse seed="46,1|87,0|18,1|110,1|63,0|86,0|6" />
+      </ReelSet5>
+      <Density type="1" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="3xHigh2">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="22,6|110,2|56,6|10,6|115,2|77,4|6,9,3,9">
+        <Collapse seed="111,1|127,1|118,1|10,0|115,0|77,0|" />
+      </ReelSet5>
+      <Density type="1" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="6xHigh3">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="10,4|113,2|105,3|37,2|71,3|106,2|2,4,7,11">
+        <Collapse seed="105,1|85,1|44,1|38,1|115,1|9,1|" />
+      </ReelSet5>
+      <Density type="1" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="5xHigh3">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="36,6|58,3|19,4|153,6|25,5|149,3|4,2,8,6">
+        <Collapse seed="11,1|116,1|140,1|150,1|43,1|149,0|" />
+      </ReelSet5>
+      <Density type="1" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="4xHigh3">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="61,5|135,5|62,3|126,4|106,3|63,6|1,5,2,2">
+        <Collapse seed="85,1|10,1|82,1|49,1|106,0|63,0|" />
+      </ReelSet5>
+      <Density type="2" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="3xHigh3">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="60,7|17,2|108,3|145,6|116,5|63,7|5,11,11,3">
+        <Collapse seed="103,1|17,0|7,1|145,0|116,0|63,0|2" />
+      </ReelSet5>
+      <Density type="2" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="6xHigh4">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="8,3|103,6|51,6|78,5|72,4|119,5|7,11,4,8">
+        <Collapse seed="7,1|43,1|51,0|117,1|96,1|86,1|10" />
+      </ReelSet5>
+      <Density type="2" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="5xHigh4">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="47,6|26,3|10,3|79,4|95,3|109,7|9,2,4,9">
+        <Collapse seed="125,1|83,1|10,0|63,1|83,1|109,0|0" />
+      </ReelSet5>
+      <Density type="1" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="4xHigh4">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="48,4|68,5|85,6|103,3|121,5|84,2|11,9,6,9">
+        <Collapse seed="1,1|20,1|50,1|82,1|121,0|84,0|" />
+      </ReelSet5>
+      <Density type="0" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="3xHigh4">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="19,3|112,3|44,4|93,3|94,3|23,4|1,5,5,6">
+        <Collapse seed="84,1|141,1|66,1|93,0|94,0|23,0|" />
+      </ReelSet5>
+      <Density type="2" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="6xLow1">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="74,2|11,3|124,6|133,2|124,3|140,7|5,9,6,8">
+        <Collapse seed="43,1|4,1|8,1|79,1|124,0|54,1|1" />
+      </ReelSet5>
+      <Density type="0" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="5xLow1">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="14,2|61,3|50,4|29,2|143,2|139,7|4,5,4,2">
+        <Collapse seed="79,1|75,1|97,1|29,0|111,1|139,0|8" />
+      </ReelSet5>
+      <Density type="1" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="4xLow1">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="14,3|27,4|6,4|133,4|96,3|17,5|2,11,10,8">
+        <Collapse seed="36,1|164,1|109,1|6,1|96,0|17,0|" />
+      </ReelSet5>
+      <Density type="2" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="3xLow1">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="131,7|47,5|138,3|142,2|152,2|100,5|4,6,3,7">
+        <Collapse seed="56,1|96,1|45,1|142,0|152,0|100,0|" />
+      </ReelSet5>
+      <Density type="2" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="6xLow2">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="33,5|171,3|46,3|134,3|62,4|123,3|6,7,11,6">
+        <Collapse seed="70,1|171,0|161,1|116,1|62,0|63,1|7,0" />
+      </ReelSet5>
+      <Density type="0" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="5xLow2">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="4,3|75,4|33,2|118,3|148,5|7,2|6,6,8,2">
+        <Collapse seed="125,1|131,1|69,1|118,0|148,0|7,0|2,3" />
+      </ReelSet5>
+      <Density type="2" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="4xLow2">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="75,7|57,3|34,2|72,2|132,6|80,2|5,8,5,3">
+        <Collapse seed="57,1|54,1|73,1|53,1|132,0|80,0|" />
+      </ReelSet5>
+      <Density type="1" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="3xLow2">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="112,2|86,5|158,3|92,5|52,2|94,7|9,2,6,10">
+        <Collapse seed="23,1|24,1|158,0|92,0|52,0|94,0|10" />
+      </ReelSet5>
+      <Density type="2" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="6xLow3">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="123,3|25,5|54,3|95,5|44,5|147,2|7,6,1,4">
+        <Collapse seed="77,1|41,1|98,1|75,1|44,0|136,1|4" />
+      </ReelSet5>
+      <Density type="2" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="5xLow3">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="109,7|146,3|120,4|61,2|72,2|99,2|7,10,10,8">
+        <Collapse seed="10,1|145,1|110,1|130,1|72,0|99,0|3" />
+      </ReelSet5>
+      <Density type="1" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="4xLow3">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="42,5|103,2|49,2|50,2|150,3|19,3|5,4,1,1">
+        <Collapse seed="17,1|71,1|161,1|40,1|150,0|19,0|" />
+      </ReelSet5>
+      <Density type="0" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="3xLow3">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="26,3|138,5|48,2|64,3|2,6|137,6|2,1,2,5">
+        <Collapse seed="122,1|159,1|78,1|64,0|2,0|137,0|" />
+      </ReelSet5>
+      <Density type="2" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="6xLow4">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="18,7|5,4|20,2|149,6|49,2|37,2|2,8,3,8">
+        <Collapse seed="17,1|5,0|116,1|149,0|132,1|137,1|0,1" />
+      </ReelSet5>
+      <Density type="2" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="5xLow4">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="45,3|110,2|164,3|146,6|48,4|118,7|11,8,9,10">
+        <Collapse seed="34,1|60,1|31,1|146,0|153,1|118,0|6" />
+      </ReelSet5>
+      <Density type="2" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="4xLow4">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="36,5|123,2|103,5|134,2|113,4|22,2|6,8,1,5">
+        <Collapse seed="80,1|127,1|40,1|134,0|113,0|22,0|5" />
+      </ReelSet5>
+      <Density type="2" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="3xLow4">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="119,2|165,6|70,3|71,6|78,3|35,2|7,1,8,3">
+        <Collapse seed="128,1|115,1|70,0|71,0|78,0|35,0|7" />
+      </ReelSet5>
+      <Density type="1" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="6xLow5">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="104,6|163,5|56,3|1,2|157,4|27,5|10,9,9,9">
+        <Collapse seed="87,1|163,0|56,0|1,0|129,1|79,1|6,3,4" />
+      </ReelSet5>
+      <Density type="2" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="5xLow5">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="36,2|86,4|138,2|106,6|155,5|8,2|8,5,10,8">
+        <Collapse seed="64,1|91,1|64,1|26,1|4,1|8,0|" />
+      </ReelSet5>
+      <Density type="2" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="4xLow5">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="9,2|130,2|9,3|0,6|40,2|135,3|4,1,4,9">
+        <Collapse seed="65,1|130,0|165,1|105,1|40,0|135,0|5" />
+      </ReelSet5>
+      <Density type="1" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="3xLow5">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="10,2|141,6|37,2|119,6|121,6|32,5|1,1,9,3">
+        <Collapse seed="99,1|141,1|37,0|119,0|121,0|32,0|5" />
+      </ReelSet5>
+      <Density type="2" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="6xLow6">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="119,4|45,3|169,6|97,5|131,5|94,4|10,2,2,10">
+        <Collapse seed="101,1|45,0|92,1|57,1|131,0|7,1|10,9" />
+      </ReelSet5>
+      <Density type="1" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="5xLow6">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="95,6|125,5|67,5|118,5|92,5|83,2|8,5,1,3">
+        <Collapse seed="107,1|11,1|117,1|27,1|119,1|83,0|" />
+      </ReelSet5>
+      <Density type="1" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="4xLow6">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="42,5|140,2|64,6|104,6|123,2|37,6|11,3,10,2">
+        <Collapse seed="60,1|56,1|64,0|37,1|123,0|37,0|6" />
+      </ReelSet5>
+      <Density type="0" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="3xLow6">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="132,5|49,6|3,3|77,2|112,6|119,4|7,3,2,11">
+        <Collapse seed="71,1|107,1|114,1|77,0|112,0|119,0|" />
+      </ReelSet5>
+      <Density type="0" />
+      <Jackpot trigger="0" />
+    </Spin>
+  </Slot>
+</Test>

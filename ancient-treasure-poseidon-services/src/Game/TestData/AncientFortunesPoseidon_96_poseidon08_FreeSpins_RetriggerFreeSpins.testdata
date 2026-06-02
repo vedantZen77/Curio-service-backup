@@ -1,0 +1,127 @@
+<Test>
+  <Key moduleID="103839" clientID="50300" loginName="atpt8" />
+  <Slot>
+    <Spin stage="BaseGame" comment="4xScatter">
+      <Display name="ReelSet1" />
+      <ReelSet1 seed="133,7|26,6|54,3|18,4|19,6|131,5|9,8,3,5" />
+      <Density type="2" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="0xScatters - 0xWilds">
+      <Display name="ReelSet8" />
+      <ReelSet8 seed="72,2|65,4|36,3|47,3|57,3|106,6|1,10,3,2" />
+      <Density type="0" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="0xScatters - 0xWilds">
+      <Display name="ReelSet8" />
+      <ReelSet8 seed="72,2|65,4|36,3|47,3|57,3|106,6|1,10,3,2" />
+      <Density type="0" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="0xScatters - 0xWilds">
+      <Display name="ReelSet8" />
+      <ReelSet8 seed="72,2|65,4|36,3|47,3|57,3|106,6|1,10,3,2" />
+      <Density type="0" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="0xScatters - 0xWilds">
+      <Display name="ReelSet8" />
+      <ReelSet8 seed="72,2|65,4|36,3|47,3|57,3|106,6|1,10,3,2" />
+      <Density type="0" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="0xScatters - 0xWilds">
+      <Display name="ReelSet8" />
+      <ReelSet8 seed="72,2|65,4|36,3|47,3|57,3|106,6|1,10,3,2" />
+      <Density type="0" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="0xScatters - 0xWilds">
+      <Display name="ReelSet8" />
+      <ReelSet8 seed="72,2|65,4|36,3|47,3|57,3|106,6|1,10,3,2" />
+      <Density type="0" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="0xScatters - 0xWilds">
+      <Display name="ReelSet8" />
+      <ReelSet8 seed="72,2|65,4|36,3|47,3|57,3|106,6|1,10,3,2" />
+      <Density type="0" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="0xScatters - 0xWilds">
+      <Display name="ReelSet8" />
+      <ReelSet8 seed="72,2|65,4|36,3|47,3|57,3|106,6|1,10,3,2" />
+      <Density type="0" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="0xScatters - 0xWilds">
+      <Display name="ReelSet8" />
+      <ReelSet8 seed="72,2|65,4|36,3|47,3|57,3|106,6|1,10,3,2" />
+      <Density type="0" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="0xScatters - 0xWilds">
+      <Display name="ReelSet8" />
+      <ReelSet8 seed="72,2|65,4|36,3|47,3|57,3|106,6|1,10,3,2" />
+      <Density type="0" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="0xScatters - 0xWilds">
+      <Display name="ReelSet8" />
+      <ReelSet8 seed="72,2|65,4|36,3|47,3|57,3|106,6|1,10,3,2" />
+      <Density type="0" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="3xScatters - 0xWilds">
+      <Display name="ReelSet7" />
+      <ReelSet7 seed="52,3|82,4|33,4|59,2|153,2|18,3|8,11,11,11" />
+      <Density type="2" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="0xScatters - 0xWilds">
+      <Display name="ReelSet8" />
+      <ReelSet8 seed="72,2|65,4|36,3|47,3|57,3|106,6|1,10,3,2" />
+      <Density type="0" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="0xScatters - 0xWilds">
+      <Display name="ReelSet8" />
+      <ReelSet8 seed="72,2|65,4|36,3|47,3|57,3|106,6|1,10,3,2" />
+      <Density type="0" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="4xScatters - 0xWilds">
+      <Display name="ReelSet6" />
+      <ReelSet6 seed="91,3|85,5|132,5|73,6|127,3|56,6|11,11,11,11">
+        <Collapse seed="35,1|83,1|131,1|121,2|106,1|56,0|" />
+      </ReelSet6>
+      <Density type="0" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="0xScatters - 0xWilds">
+      <Display name="ReelSet8" />
+      <ReelSet8 seed="72,2|65,4|36,3|47,3|57,3|106,6|1,10,3,2" />
+      <Density type="0" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="0xScatters - 0xWilds">
+      <Display name="ReelSet8" />
+      <ReelSet8 seed="72,2|65,4|36,3|47,3|57,3|106,6|1,10,3,2" />
+      <Density type="0" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="0xScatters - 0xWilds">
+      <Display name="ReelSet8" />
+      <ReelSet8 seed="72,2|65,4|36,3|47,3|57,3|106,6|1,10,3,2" />
+      <Density type="0" />
+      <Jackpot trigger="0" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="0xScatters - 0xWilds">
+      <Display name="ReelSet8" />
+      <ReelSet8 seed="72,2|65,4|36,3|47,3|57,3|106,6|1,10,3,2" />
+      <Density type="0" />
+      <Jackpot trigger="0" />
+    </Spin>
+  </Slot>
+</Test>

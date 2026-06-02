@@ -1,0 +1,16 @@
+<Test>
+  <Key moduleID="104463" loginName="" />
+  <Slot>
+    <!-- no-win sequence end where bomb bonus should not be awarded -->
+     <!-- Base game trigger case: 4 Scatter -->
+    <Spin stage="BaseGame" comment="4xScatter">
+      <Display name="ReelSet3" />
+      <ReelSet3 seed="29,5|80,5|96,5|130,5|30,5|20,5" />
+    </Spin>
+
+    <Spin stage="FreeSpins" comment="Bombs on screen but no sequence win end">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="31,5|13,5|21,5|127,5|116,5|10,5" />
+    </Spin>
+  </Slot>
+</Test>

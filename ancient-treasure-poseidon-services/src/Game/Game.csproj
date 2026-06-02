@@ -1,0 +1,49 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net6.0;net461</TargetFrameworks>
+    <OutputType>Library</OutputType>
+    <GameName>Game</GameName>
+    <Product>Game</Product>
+    <RootNamespace>Anvil.GameLogic</RootNamespace>
+    <AssemblyVersion>0.1.0</AssemblyVersion>
+	<FileVersion>0.1.0</FileVersion>
+	<InformationalVersion>baadf00d-develop</InformationalVersion>
+    <Description>$(GameName) Anvil Service</Description>
+    <ContentTargetFolders>content</ContentTargetFolders>
+    <AssemblyName>103839</AssemblyName>
+  </PropertyGroup>
+  
+  <PropertyGroup>
+    <DisableFastUpToDateCheck>true</DisableFastUpToDateCheck>
+  </PropertyGroup>
+  
+  <ItemGroup>
+    <Content Include="Data\**">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      <Pack>true</Pack>
+    </Content>
+    <Content Include="Strategy\**">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      <Pack>true</Pack>
+    </Content>
+    <Content Include="TestData\**">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      <Pack>true</Pack>
+    </Content>
+  </ItemGroup>
+  
+  <ItemGroup>
+    <PackageReference Include="Anvil.Slot.Engine" Version="2.3.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <AssemblyAttribute Include="System.Runtime.CompilerServices.InternalsVisibleTo">
+      <_Parameter1>Game.Tests</_Parameter1>
+    </AssemblyAttribute>
+  </ItemGroup>
+
+  <ProjectExtensions>
+    <VisualStudio><UserProperties /></VisualStudio>
+  </ProjectExtensions>
+
+</Project>

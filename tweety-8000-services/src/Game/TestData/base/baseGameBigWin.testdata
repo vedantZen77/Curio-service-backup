@@ -1,0 +1,12 @@
+<Test>
+  <Key moduleID="104463" loginName="" />
+  <Slot>
+     <Spin stage="BaseGame" comment="12xHigh2">
+     <Display name="ReelSet1" />
+     <ReelSet1 seed="42,5|14,5|9,5|87,5|123,5|96,5" />
+     </Spin>
+  </Slot>
+</Test>
+
+
+

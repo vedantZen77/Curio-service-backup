@@ -1,0 +1,8 @@
+<Test>
+  <Key moduleID="104463" loginName="buybasic" />
+  <Slot>
+    <Purchase option="0" />
+    <Purchase option="1" />
+  </Slot>
+</Test>
+

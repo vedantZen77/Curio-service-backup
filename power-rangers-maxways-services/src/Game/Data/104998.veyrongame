@@ -1,0 +1,12 @@
+<VeyronGame>
+  <VeyronPlugin name="Anvil.Slot.Veyron-2.3.3.dll" />
+   <AdditionalGameFiles>
+    <File name="104998.json" />
+    <File name="104998.veyron.json" />
+  </AdditionalGameFiles>
+  <AdditionalPluginFiles>
+    <File name="104998.dll" />
+    <File name="Anvil.Slot.Engine-2.3.3.dll" />
+    <File name="Anvil.Core.Engine-2.3.3.dll" />
+  </AdditionalPluginFiles>
+</VeyronGame>

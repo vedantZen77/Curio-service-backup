@@ -1,0 +1,69 @@
+{
+  "SimulatorDLLFileName": "Anvil.TestHarness.Slot.Forge.dll",
+  "NumThreads": 1, // 7
+  "NumGames": 1, // 10000000000
+  "SimulatorConfig": {
+    "ForgeGameFileName": "Data/ForgeGame.json",
+    "ConfigFileName": "Data/104463.json",
+    "ScriptFileName": "104463.dll",
+    "StrategyFileName": "Strategy/DefaultBet.strategy",
+    "EnableTestData": false,
+    "TestDataFileName": "",
+    "Stats": {
+      "AssemblyFileName": "Plugin.dll",
+      "Config": "Anvil.json"
+    },
+    "Diagnostics": {
+      "AssemblyFileName": "Plugin.dll",
+      "Enabled": true,
+      "Modules": [
+        {
+          "Name": "SpinResult",
+          "Enabled": true,
+          "Config": {
+            "ShowInGameProgress": true,
+            "ShowTokens": true
+          }
+        },
+        {
+          "Name": "Custom",
+          "Enabled": false
+        },
+        {
+          "Name": "Transaction",
+          "Enabled": false
+        },
+        {
+          "Name": "TestData",
+          "Enabled": true
+        }
+      ]
+    },
+    "BetSettings": {
+      "Bets": {
+        "slot": {
+          "Type": "Spin",
+          "Min": 20,
+          "Max": 10000,
+          "Default": 200
+        },
+        "purchase0": {
+          "Type": "Purchase",
+          "Min": 20,
+          "Max": 100000,
+          "Default": 44000
+        },
+        "purchase1": {
+          "Type": "Purchase",
+          "Min": 20,
+          "Max": 100000,
+          "Default": 44000
+        }
+      }
+    },
+    "Rng": {
+      "AssemblyName": "AnvilRngWrapperForge.dll",
+      "Enabled": false
+    }
+  }
+}

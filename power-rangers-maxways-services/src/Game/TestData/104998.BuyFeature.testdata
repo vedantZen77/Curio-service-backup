@@ -1,0 +1,19 @@
+<Test>
+  <Key moduleID="104998" loginName="buytester" />
+  <Slot>
+    <Purchase option="0">
+      <StandardFreeSpins spins="12" multiplier="1" />
+    </Purchase>
+
+    <Spin stage="FreeSpins">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="22,7|25,5|72,4|115,2|74,3|84,6">
+        <Collapse seed="122,2|24,1|72,0|127,2|118,1|106,2" />
+        <Collapse seed="90,1|10,2|53,4|127,0|118,0|106,0" />
+        <Collapse seed="97,1|116,2|33,1|127,0|118,0|106,0" />
+      </ReelSet5>
+      <Density type="1" />
+    </Spin>
+  </Slot>
+</Test>
+

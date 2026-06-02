@@ -1,0 +1,13 @@
+<Test>
+  <Key moduleID="104463" loginName="" />
+  <Slot>
+    <!-- Cluster with cascade: Cluster win (Collapse=true) triggers tumble; collapse seeds define next drop. -->
+    <Spin stage="BaseGame" comment="Cluster then cascade">
+      <Display name="ReelSet1" />
+      <ReelSet1 seed="0,5|0,5|0,5|0,5|0,5|0,5">
+        <Collapse seed="10,5|10,5|10,5|10,5|10,5|10,5" />
+      </ReelSet1>
+      <Density type="0" />
+    </Spin>
+  </Slot>
+</Test>

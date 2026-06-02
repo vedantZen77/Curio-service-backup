@@ -1,0 +1,10 @@
+<Test>
+  <Key moduleID="104463" loginName="" />
+  <Slot>
+    <!-- Cluster: Two or more symbols each meeting threshold - multiple cluster wins. -->
+    <Spin stage="BaseGame" comment="Cluster multiple symbols: 8+ High1 and 8+ High2">
+      <Display name="ReelSet1" />
+      <ReelSet1 seed="5,5|10,5|15,5|20,5|25,5|0,5" />
+    </Spin>
+  </Slot>
+</Test>

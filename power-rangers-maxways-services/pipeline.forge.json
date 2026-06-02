@@ -1,0 +1,119 @@
+{
+	"version": "1.0",
+    "nugetFeeds":
+    [
+        {
+            "url":"https://api.nuget.org/v3/index.json",
+            "protocolVersion":"3"
+        },
+        {
+            "url": "https://gametechgit.gamesglobal.com/api/v4/projects/802/packages/nuget/index.json",
+            "user": "#gtg-sa-user#",
+            "password": "#gtg-sa-pat#"
+        },
+		{
+            "url":"https://gametechgit.gamesglobal.com/api/v4/projects/1110/packages/nuget/index.json",
+            "user":"#gtg-sa-user#",
+            "password":"#gtg-sa-pat#"
+        }
+    ],
+	"gameFiles":
+	[
+		{
+			"critical": true,
+			"category": "config",
+			"pathInRepository": "src/Game/bin/Release/net6.0/Data/",
+			"name": "ForgeGame.json",
+			"pathInPackage": "Forge/",
+			"addToHashesList": true
+		},
+		{
+			"critical": true,
+			"category": "config",
+			"pathInRepository": "src/Game/bin/Release/net6.0/Data/",
+			"name": "104998.json",
+			"pathInPackage": "Forge/",
+			"addToHashesList": true
+		},
+		{
+			"critical": true,
+			"category": "config",
+			"pathInRepository": "src/Game/bin/Release/net6.0/Data/",
+			"name": "104998.forge.json",
+			"pathInPackage": "Forge/",
+			"addToHashesList": true
+		},
+		{
+			"critical": true,
+			"category": "binary",
+			"pathInRepository": "src/Plugin/bin/Release/net6.0/",
+			"name": "104998.dll",
+			"pathInPackage": "Forge/",
+			"addToHashesList": true
+		},
+		{
+			"critical": true,
+			"category": "binary",
+			"pathInRepository": "src/Plugin/bin/Release/net6.0/Harness/",
+			"name": "Anvil.Slot.Forge-2.3.3.dll",
+			"pathInPackage": "Forge/",
+			"addToHashesList": true
+		},
+		{
+			"critical": true,
+			"category": "binary",
+			"pathInRepository": "src/Plugin/bin/Release/net6.0/",
+			"name": "Anvil.Core.Engine-2.3.3.dll",
+			"pathInPackage": "Forge/",
+			"addToHashesList": true
+		},
+		{
+			"critical": false,
+			"category": "binary",
+			"pathInRepository": "src/Plugin/bin/Release/net6.0/",
+			"name": "Anvil.Random.Interfaces-2.1.1.dll",
+			"pathInPackage": "Forge/",
+			"addToHashesList": true
+		},
+		{
+			"critical": true,
+			"category": "binary",
+			"pathInRepository": "src/Plugin/bin/Release/net6.0/",
+			"name": "Anvil.Slot.Engine-2.3.3.dll",
+			"pathInPackage": "Forge/",
+			"addToHashesList": true
+		},
+        {
+			"critical": false,
+			"category": "extra",
+			"pathInRepository": "src/Game/bin/Release/net6.0/Strategy/",
+			"name": "DefaultBet.strategy",
+			"pathInPackage": "Extras/Strategy/",
+			"addToHashesList": false
+		},
+        {
+			"critical": false,
+			"category": "extra",
+			"pathInRepository": "src/Game/bin/Release/net6.0/Strategy/",
+			"name": "MaxBet.strategy",
+			"pathInPackage": "Extras/Strategy/",
+			"addToHashesList": false
+		},
+        {
+			"critical": false,
+			"category": "extra",
+			"pathInRepository": "src/Game/bin/Release/net6.0/Strategy/",
+			"name": "MinBet.strategy",
+			"pathInPackage": "Extras/Strategy/",
+			"addToHashesList": false
+		},
+        {
+			"critical": false,
+			"category": "extra",
+			"pathInRepository": "src/Game/bin/Release/net6.0/Strategy/",
+			"name": "RandomBet.strategy",
+			"pathInPackage": "Extras/Strategy/",
+			"addToHashesList": false
+		}
+	]
+}

@@ -1,0 +1,75 @@
+<Test>
+  <Key moduleID="104463" loginName="" />
+  <Slot>
+	<Spin stage="BaseGame" comment="3xScatter">
+		<Display name="ReelSet3" />
+		<ReelSet3 seed="29,3|23,5|99,2|20,7|99,4|130,2" />
+		<Feature stage="FreeSpinsChoice" />
+	</Spin>
+
+    <Bonus stage="FreeSpinsChoice" name="FreeSpinsChoice">
+      <FreeSpinsChoice pickIndex="0" />
+    </Bonus>
+
+	  <Spin stage="BaseGame" comment="3xScatter">
+		  <Display name="ReelSet3" />
+		  <ReelSet3 seed="29,3|23,5|99,2|20,7|99,4|130,2" />
+		  <Feature stage="FreeSpinsChoice" />
+	  </Spin>
+
+	  <Bonus stage="FreeSpinsChoice" name="FreeSpinsChoice">
+		  <FreeSpinsChoice pickIndex="1" />
+	  </Bonus>
+
+	  <Spin stage="BaseGame" comment="3xScatter">
+		  <Display name="ReelSet3" />
+		  <ReelSet3 seed="29,3|23,5|99,2|20,7|99,4|130,2" />
+		  <Feature stage="FreeSpinsChoice" />
+	  </Spin>
+
+	  <Bonus stage="FreeSpinsChoice" name="FreeSpinsChoice">
+		  <FreeSpinsChoice pickIndex="2" />
+	  </Bonus>
+
+	  <Spin stage="BaseGame" comment="3xScatter">
+		  <Display name="ReelSet3" />
+		  <ReelSet3 seed="29,3|23,5|99,2|20,7|99,4|130,2" />
+		  <Feature stage="FreeSpinsChoice" />
+	  </Spin>
+
+	  <Bonus stage="FreeSpinsChoice" name="FreeSpinsChoice">
+		  <FreeSpinsChoice pickIndex="3" />
+	  </Bonus>
+
+	  <Spin stage="BaseGame" comment="3xScatter">
+		  <Display name="ReelSet3" />
+		  <ReelSet3 seed="29,3|23,5|99,2|20,7|99,4|130,2" />
+		  <Feature stage="FreeSpinsChoice" />
+	  </Spin>
+
+	  <Bonus stage="FreeSpinsChoice" name="FreeSpinsChoice">
+		  <FreeSpinsChoice pickIndex="4" />
+	  </Bonus>
+
+	  <Spin stage="BaseGame" comment="3xScatter">
+		  <Display name="ReelSet3" />
+		  <ReelSet3 seed="29,3|23,5|99,2|20,7|99,4|130,2" />
+		  <Feature stage="FreeSpinsChoice" />
+	  </Spin>
+
+	  <Bonus stage="FreeSpinsChoice" name="FreeSpinsChoice">
+		  <FreeSpinsChoice pickIndex="5" />
+	  </Bonus>
+
+	  <Spin stage="BaseGame" comment="3xScatter">
+		  <Display name="ReelSet3" />
+		  <ReelSet3 seed="29,3|23,5|99,2|20,7|99,4|130,2" />
+		  <Feature stage="FreeSpinsChoice" />
+	  </Spin>
+
+	  <Bonus stage="FreeSpinsChoice" name="FreeSpinsChoice">
+		  <FreeSpinsChoice pickIndex="6" />
+	  </Bonus>
+  </Slot>
+</Test>
+

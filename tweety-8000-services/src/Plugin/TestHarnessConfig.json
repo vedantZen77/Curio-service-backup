@@ -1,0 +1,39 @@
+{
+  "SimulatorDLLFileName": "Anvil.TestHarness.Slot.dll",
+  "NumThreads": 1, // 7
+  "NumGames": 1, // 1000000000
+  "SimulatorConfig": {
+    "ConfigFileName": "Data/104463.json",
+    "ScriptFileName": "104463.dll",
+    "StrategyFileName": "Strategy/DefaultBet.strategy",
+    "EnableTestData": false,
+    //"TestDataFileName": "TestData/cluster/clusterCascade.testdata",
+    "TestDataFileName": "TestData/smallWin.testdata",
+    "Stats": {
+      "AssemblyFileName": "Plugin.dll",
+      "Config": "Anvil.json"
+    },
+    "Diagnostics": {
+      "AssemblyFileName": "Plugin.dll",
+      "Enabled": true,
+      "Modules": [
+        {
+          "Name": "SpinResult",
+          "Enabled": true,
+          "Config": {
+            "ShowInGameProgress": true,
+            "ShowTokens": true
+          }
+        },
+        {
+          "Name": "Custom",
+          "Enabled": false
+        }
+      ]
+    },
+    "Bet": {
+      "ChipSizes": [ 2, 5, 10, 20, 50 ],
+      "NumChips": [ 1, 2 ]
+    }
+  }
+}

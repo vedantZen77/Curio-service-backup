@@ -1,0 +1,77 @@
+{
+  "SimulatorDLLFileName": "Anvil.TestHarness.Slot.Veyron.dll",
+  "NumThreads": 8,
+  "NumGames": 5000000,
+  "SimulatorConfig": {
+    "VeyronGameFileName": "Data/103839.veyrongame",
+    "ConfigFileName": "Data/103839.json",
+    "ScriptFileName": "103839.dll",
+    "StrategyFileName": "Strategy/DefaultBet.strategy",
+    "EnableTestData": false,
+    "TestDataFileName": "",
+    "Stats": {
+      "AssemblyFileName": "Plugin.dll",
+      "Config": "Anvil.json"
+    },
+    "Diagnostics": {
+      "AssemblyFileName": "Plugin.dll",
+      "Enabled": true,
+      "Modules": [
+        {
+          "Name": "SpinResult",
+          "Enabled": true,
+          "Config": {
+            "ShowInGameProgress": true,
+            "ShowTokens": true
+          }
+        },
+        {
+          "Name": "Custom",
+          "Enabled": false
+        },
+        {
+          "Name": "TestData",
+          "Enabled": true
+        }
+      ]
+    },
+    "BetSettings": [
+      {
+        "Name": "MinBet",
+        "IntValue": 20
+      },
+      {
+        "Name": "MaxBet",
+        "IntValue": 2000
+      },
+      {
+        "Name": "DefaultChipSize",
+        "IntValue": 20
+      },
+      {
+        "Name": "DefaultNumChips",
+        "IntValue": 20
+      },
+      {
+        "Name": "MaxGambleWin",
+        "IntValue": 0
+      },
+      {
+        "Name": "MinNumChips",
+        "IntValue": 20
+      },
+      {
+        "Name": "MaxNumChips",
+        "IntValue": 40
+      },
+      {
+        "Name": "MaxPurchaseBet",
+        "IntValue": 400000
+      }
+    ],
+    "Rng": {
+      "AssemblyName": "AnvilRngWrapperVeyron.dll",
+      "Enabled": false
+    }
+  }
+}

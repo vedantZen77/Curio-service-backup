@@ -1,0 +1,11 @@
+<Test>
+  <Key moduleID="104463" loginName="" />
+  <Slot>
+    <!-- Cluster: Wilds are not counted. Only native symbol count matters (e.g. 8 High1 + 2 Wild = 8, qualifies). -->
+    <!-- Use when base game has wild symbols; this game may not. -->
+    <Spin stage="BaseGame" comment="Cluster wild excluded: 8 High1 + wilds">
+      <Display name="ReelSet1" />
+      <ReelSet1 seed="0,5|0,5|0,5|0,5|0,5|0,5" />
+    </Spin>
+  </Slot>
+</Test>

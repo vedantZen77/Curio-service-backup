@@ -1,0 +1,10 @@
+<Test>
+  <Key moduleID="104463" loginName="" />
+  <Slot>
+    <!-- Cluster: Each symbol gets its own tier (e.g. High1 12→12+ tier, High2 9→8-9 tier). -->
+    <Spin stage="BaseGame" comment="Cluster correct tier per symbol">
+      <Display name="ReelSet1" />
+      <ReelSet1 seed="0,5|0,5|0,5|0,5|0,5|0,5" />
+    </Spin>
+  </Slot>
+</Test>

@@ -1,0 +1,10 @@
+<Test>
+  <Key moduleID="104463" loginName="FLPT1" />
+  <Slot>
+	  <Spin stage="BaseGame" comment="3xScatter">
+		  <Display name="ReelSet1" />
+		  <ReelSet1 seed="31,5|88,5|103,5|93,5|115,5|19,5" />
+		  <Feature stage="FreeSpinsChoice" />
+	  </Spin>
+  </Slot>
+</Test>

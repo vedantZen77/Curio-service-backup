@@ -1,0 +1,36 @@
+{
+  "profiles": {
+    "TestHarness Test": {
+      "commandName": "Executable",
+      "executablePath": "Harness\\Anvil.TestHarness.exe",
+      "commandLineArgs": "--config TestHarnessConfig.json --mode Test"
+    },
+    "TestHarness RTP": {
+      "commandName": "Executable",
+      "executablePath": "Harness\\Anvil.TestHarness.exe",
+      "commandLineArgs": "--config TestHarnessConfig.json --mode RTP"
+    },
+    "TestHarness Forge Test": {
+      "commandName": "Executable",
+      "executablePath": "Harness\\Anvil.TestHarness.exe",
+      "commandLineArgs": "--config TestHarnessForgeConfig.json --mode Test"
+    },
+    "TestHarness Forge RTP": {
+      "commandName": "Executable",
+      "executablePath": "Harness\\Anvil.TestHarness.exe",
+      "commandLineArgs": "--config TestHarnessForgeConfig.json --mode RTP"
+    },
+    "TestHarness Veyron Test": {
+      "commandName": "Executable",
+      "executablePath": "Harness\\Anvil.TestHarness.exe",
+      "workingDirectory": "bin\\Debug\\net461",
+      "commandLineArgs": "--config TestHarnessVeyronConfig.json --mode Test"
+    },
+    "TestHarness Veyron RTP": {
+      "commandName": "Executable",
+      "executablePath": "Harness\\Anvil.TestHarness.exe",
+      "workingDirectory": "bin\\Debug\\net461",
+      "commandLineArgs": "--config TestHarnessVeyronConfig.json --mode RTP"
+    }
+  }
+}

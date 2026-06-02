@@ -1,0 +1,11 @@
+<Test>
+  <Key moduleID="103839" clientID="50300" loginName="atpt11" />
+  <Slot>
+    <Spin stage="BaseGame" comment="Trigger FS + Jackpot">
+      <Display name="ReelSet1" />
+      <ReelSet1 seed="83,3|62,4|125,2|29,6|34,6|133,6|0,0,0,0" />
+      <Density type="0" />
+      <Jackpot trigger="1" />
+    </Spin>
+  </Slot>
+</Test>

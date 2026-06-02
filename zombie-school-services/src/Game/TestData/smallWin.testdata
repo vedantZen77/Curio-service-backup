@@ -1,0 +1,9 @@
+    <Test>
+  <Key moduleID="104463" loginName="FLPT15" />
+  <Slot>
+    <Spin stage="BaseGame" comment="BaseGame:Spin:ReelSet1 Max Wins">
+        <Display name="ReelSet1" />
+        <ReelSet1 seed="40,8|40,4|119,6|120,2|1,2|75,4" />
+    </Spin>
+  </Slot>
+</Test>

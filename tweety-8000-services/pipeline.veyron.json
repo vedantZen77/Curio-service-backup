@@ -1,0 +1,90 @@
+{
+  "version": "1.0",
+  "nugetFeeds":
+  [
+    {
+      "url":"https://api.nuget.org/v3/index.json",
+      "protocolVersion":"3"
+    },
+    {
+      "url":"https://gametechgit.gamesglobal.com/api/v4/projects/1110/packages/nuget/index.json",
+      "user":"#gtg-sa-user#",
+      "password":"#gtg-sa-pat#"
+    }
+  ],
+  "gameFiles":
+  [
+    {
+      "critical": true,
+      "category": "config",
+      "pathInRepository": "src/Game/bin/Release/net461/Data/",
+      "name": "104463.veyrongame",
+      "pathInPackage": "",
+      "addToHashesList": true
+    },
+    {
+      "critical": true,
+      "category": "config",
+      "pathInRepository": "src/Game/bin/Release/net461/Data/",
+      "name": "104463.json",
+      "pathInPackage": "",
+      "addToHashesList": true
+    },
+    {
+      "critical": true,
+      "category": "config",
+      "pathInRepository": "src/Game/bin/Release/net461/Data/",
+      "name": "104463.veyron.json",
+      "pathInPackage": "",
+      "addToHashesList": true
+    },
+    {
+      "critical": true,
+      "category": "binary",
+      "pathInRepository": "src/Plugin/bin/Release/net461/Harness/",
+      "name": "Anvil.Slot.Veyron-2.3.3.dll",
+      "pathInPackage": "",
+      "addToHashesList": true
+    },
+    {
+      "critical": true,
+      "category": "binary",
+      "pathInRepository": "src/Game/bin/Release/net461/",
+      "name": "104463.dll",
+      "pathInPackage": "",
+      "addToHashesList": true
+    },
+    {
+      "critical": true,
+      "category": "binary",
+      "pathInRepository": "src/Game/bin/Release/net461/",
+      "name": "Anvil.Core.Engine-2.3.3.dll",
+      "pathInPackage": "",
+      "addToHashesList": true
+    },
+    {
+      "critical": false,
+      "category": "binary",
+      "pathInRepository": "src/Game/bin/Release/net461/",
+      "name": "Anvil.Json-2.1.0.dll",
+      "pathInPackage": "",
+      "addToHashesList": true
+    },
+    {
+      "critical": false,
+      "category": "binary",
+      "pathInRepository": "src/Game/bin/Release/net461/",
+      "name": "Anvil.Random.Interfaces-2.1.1.dll",
+      "pathInPackage": "",
+      "addToHashesList": true
+    },
+    {
+      "critical": true,
+      "category": "binary",
+      "pathInRepository": "src/Game/bin/Release/net461/",
+      "name": "Anvil.Slot.Engine-2.3.3.dll",
+      "pathInPackage": "",
+      "addToHashesList": true
+    }
+  ]
+}

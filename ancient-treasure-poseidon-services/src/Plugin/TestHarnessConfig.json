@@ -1,0 +1,38 @@
+{
+  "SimulatorDLLFileName": "Anvil.TestHarness.Slot.dll",
+  "NumThreads": 1, // 7
+  "NumGames": 2, // 1000000000
+  "SimulatorConfig": {
+    "ConfigFileName": "Data/103839.json",
+    "ScriptFileName": "103839.dll",
+    "StrategyFileName": "Strategy/Buy.strategy",
+    "EnableTestData": false,
+    "TestDataFileName": "TestData/AncientFortunesPoseidon_96_poseidon09_BaseGame_TriggerJackpot.testdata",
+    "Stats": {
+      "AssemblyFileName": "Plugin.dll",
+      "Config": "Anvil.json"
+    },
+    "Diagnostics": {
+      "AssemblyFileName": "Plugin.dll",
+      "Enabled": true,
+      "Modules": [
+        {
+          "Name": "SpinResult",
+          "Enabled": true,
+          "Config": {
+            "ShowInGameProgress": true,
+            "ShowTokens": true
+          }
+        },
+        {
+          "Name": "Custom",
+          "Enabled": false
+        }
+      ]
+    },
+    "Bet": {
+      "ChipSizes": [ 2, 5, 10, 20, 50 ],
+      "NumChips": [ 1, 2 ]
+    }
+  }
+}

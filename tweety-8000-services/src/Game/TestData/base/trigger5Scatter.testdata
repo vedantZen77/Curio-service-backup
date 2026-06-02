@@ -1,0 +1,10 @@
+<Test>
+  <Key moduleID="104463" loginName="" />
+  <Slot>
+    <!-- Base game trigger case: 5 Scatter -->
+    <Spin stage="BaseGame" comment="5xScatter">
+      <Display name="ReelSet1" />
+      <ReelSet1 seed="78,5|85,5|99,5|53,5|85,5|95,5" />
+    </Spin>
+  </Slot>
+</Test>

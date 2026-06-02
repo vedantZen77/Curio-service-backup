@@ -1,0 +1,10 @@
+<Test>
+  <Key moduleID="104463" loginName="" />
+  <Slot>
+    <!-- Cluster: No win - symbol counts below minimum threshold (e.g. no symbol has 8+). -->
+    <Spin stage="BaseGame" comment="Cluster no win: counts below 8">
+      <Display name="ReelSet1" />
+      <ReelSet1 seed="10,5|20,5|30,5|40,5|50,5|60,5" />
+    </Spin>
+  </Slot>
+</Test>

@@ -1,0 +1,10 @@
+<Test>
+  <Key moduleID="104463" loginName="" />
+  <Slot>
+    <Spin stage="BaseGame" comment="4xScatter">
+		<Display name="ReelSet1" />
+		<ReelSet1 seed="44,6|27,7|21,3|115,5|103,5|89,2" />
+		<Density type="0" />
+	</Spin>
+  </Slot>
+</Test>

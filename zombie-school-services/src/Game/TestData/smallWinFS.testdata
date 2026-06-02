@@ -1,0 +1,35 @@
+    <Test>
+  <Key moduleID="104463" loginName="FLPT6" />
+  <Slot>
+	  <Spin stage="BaseGame" comment="3xScatter">
+		  <Display name="ReelSet1" />
+		  <ReelSet1 seed="31,8|88,2|103,4|93,2|115,2|24,7" />
+		  <Feature stage="FreeSpinsChoice" />
+	  </Spin>
+
+	  <Spin stage="FreeSpins" comment="Max Events">
+          <Display name="ReelSet6" />
+          <ReelSet6 seed="45,8|124,6|121,3|99,4|58,3|125,3" />
+      </Spin>
+
+      <Spin stage="FreeSpins" comment="Max Events">
+          <Display name="ReelSet6" />
+          <ReelSet6 seed="45,8|124,6|121,3|99,4|58,3|125,3" />
+      </Spin>
+
+      <Spin stage="FreeSpins" comment="Max Events">
+          <Display name="ReelSet6" />
+          <ReelSet6 seed="45,8|124,6|121,3|99,4|58,3|125,3" />
+      </Spin>
+
+      <Spin stage="FreeSpins" comment="Max Events">
+          <Display name="ReelSet6" />
+          <ReelSet6 seed="45,8|124,6|121,3|99,4|58,3|125,3" />
+      </Spin>
+
+      <Spin stage="FreeSpins" comment="Max Events">
+          <Display name="ReelSet6" />
+          <ReelSet6 seed="45,8|124,6|121,3|99,4|58,3|125,3" />
+      </Spin>
+  </Slot>
+</Test>

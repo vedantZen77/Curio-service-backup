@@ -1,0 +1,14 @@
+<Test>
+  <Key moduleID="104463" loginName="" />
+  <Slot>
+	<Spin stage="BaseGame" comment="3xScatterAB">
+		<ReelSet8 seed="29,3|23,5|99,2|20,7|99,4|130,2" />
+		<Feature stage="FreeSpinsChoice" />
+	</Spin>
+
+    <Bonus stage="FreeSpinsChoice" name="FreeSpinsChoice">
+      <FreeSpinsChoice pickIndex="4" />
+    </Bonus>
+  </Slot>
+</Test>
+

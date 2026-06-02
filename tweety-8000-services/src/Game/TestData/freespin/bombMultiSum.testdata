@@ -1,0 +1,61 @@
+<Test>
+  <Key moduleID="104463" loginName="" />
+  <Slot>
+    <!-- multiple bombs across tumbles to validate sum-based multiplier behavior -->
+    <!-- Base game trigger case: 4 Scatter -->
+    <Spin stage="BaseGame" comment="4xScatter">
+      <Display name="ReelSet3" />
+      <ReelSet3 seed="29,5|80,5|96,5|130,5|30,5|20,5" />
+    </Spin>
+
+    <Spin stage="FreeSpins" comment="Multiple bombs in one tumble sequence">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="63,5|16,5|3,5|73,5|121,5|2,5">
+        <Collapse seed="138,1|73,1|121,2|11,5|121,0|5,2" />
+        <Collapse seed="138,0|103,2|60,3|11,1|55,3|5,0" />
+        <Collapse seed="141,2|94,1|58,1|11,0|3,4|5,0" />
+      </ReelSet5>
+    </Spin>
+
+    <Spin stage="FreeSpins" comment="Single bomb then sequence end">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="63,5|16,5|3,5|73,5|121,5|2,5">
+        <Collapse seed="8,1|10,1|8,2|8,5|11,0|70,2" />
+      </ReelSet5>
+    </Spin>
+    <Spin stage="FreeSpins" comment="Free spin">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="31,5|13,5|27,5|127,5|116,5|10,5" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="Free spin">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="31,5|13,5|27,5|127,5|116,5|10,5" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="Free spin">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="31,5|13,5|27,5|127,5|116,5|10,5" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="Free spin">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="31,5|13,5|27,5|127,5|116,5|10,5" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="Free spin">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="31,5|13,5|27,5|127,5|116,5|10,5" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="Free spin">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="31,5|13,5|27,5|127,5|116,5|10,5" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="Free spin">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="31,5|13,5|27,5|127,5|116,5|10,5" />
+    </Spin>
+    <Spin stage="FreeSpins" comment="Free spin">
+      <Display name="ReelSet5" />
+      <ReelSet5 seed="31,5|13,5|27,5|127,5|116,5|10,5" />
+    </Spin>
+  
+
+  </Slot>
+</Test>
